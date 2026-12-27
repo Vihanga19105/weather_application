@@ -1,3 +1,6 @@
+.body {
+    background-color: #F1F5F9;
+}
 .main_header_div{
     background-color: midnightblue;
     display: flex;
@@ -48,4 +51,150 @@
     font-size: 20px;
     padding: 10px;
     height: 2%;
+}
+
+.main_container {
+    width: 95%;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    gap: 30px;
+    background-color: white;
+    border-radius: 10px;
+    
+}
+
+.left_container {
+    flex: 1;
+}
+
+.right_container {
+    flex: 1;
+}
+
+.left_container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left_container_top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left_container_top_left {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left_container_top_right {
+    flex: 1;
+}
+
+.left_container_top_left img {
+    width: 150px;
+    height: auto;
+}
+
+.left_container_top_right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.location img {
+    width: 22px;
+    height: 22px;
+}
+
+.left_container_bottom {
+    display: flex;
+    background-color: #DBEAFE;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 20px;
+}
+
+.left_container_bottom_left,
+.left_container_bottom_right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: white;
+}
+
+.left_container_bottom img {
+    width: 45px;
+    height: 45px;
+}
+
+/* Right Container */
+
+.right_container {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 15px;
+    background-color: #DBEAFE;
+}
+
+/* Individual Weather Item */
+
+.weather_item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+}
+
+/* Weather Item Title */
+
+.weather_item_title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid gray;
+    padding-bottom: 10px;
+}
+
+/* Weather Icons */
+
+.weather_item_title img {
+    width: 25px;
+    height: 25px;
+}
+
+/* Weather Heading */
+
+.weather_item_title h4 {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Weather Value */
+
+.weather_item p {
+    font-size: 20px;
+    margin: 0;
 }
